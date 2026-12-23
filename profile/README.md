@@ -21,7 +21,7 @@ The Klaus Project LLC ships across the whole stack: Flutter apps for the app sto
 - Production **Node/Express + SQLite** sites and CMSes with Stripe, auth, and full deploy tooling.
 
 ### 🦀 Systems (Rust)
-- **Derakus Defender** & **Derakus Tuneup** — security and system-maintenance products on a shared Rust core.
+- **Deraku's Defender** & **Deraku's Tune-up** — security and system-maintenance products on a shared Rust core. In development, not released yet.
 
 ### 🧰 Creator Tools
 - **Pavoganis Ultimate Organizer** — a Unity Editor productivity suite (asset organization, dependency graphs, batch operations).
